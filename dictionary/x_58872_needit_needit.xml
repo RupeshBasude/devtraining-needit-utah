@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element audit="true" db_object_id="6fb3bc5b83c24b105465eec0deaad3ad" extends="task" label="NeedIt" max_length="40" name="x_58872_needit_needit" type="collection">
+        <element label="Target" max_length="38" name="target" type="decimal"/>
+        <element attributes="target_field=percent_complete_target,target_threshold_colors=0:#E9967A;33:#FF1493;66:#FF4500;90:#663399,target_field=target" label="% Complete" max_length="38" name="complete" type="percent_complete"/>
         <element attributes="edge_encryption_enabled=true" label="Other" max_length="40" name="u_other" type="string"/>
         <element label="Requested for" mandatory="true" max_length="32" name="u_requested_for" reference="sys_user" type="reference"/>
         <element attributes="edge_encryption_enabled=true" choice="3" default="legal" label="Request type" mandatory="true" max_length="40" name="u_request_type" type="string">
