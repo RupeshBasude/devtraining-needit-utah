@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="DELETE">
+        <choices/>
+        <description>This property guides whether to enable log points feature or not</description>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_58872_needit.glide.debug.log_point</name>
+        <read_roles>admin</read_roles>
+        <suffix>glide.debug.log_point</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-30 13:55:14</sys_created_on>
+        <sys_id>3d94c495830f8b905465eec0deaad360</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_58872_needit.glide.debug.log_point</sys_name>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_update_name>sys_properties_3d94c495830f8b905465eec0deaad360</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-30 13:55:14</sys_updated_on>
+        <type>boolean</type>
+        <value>true</value>
+        <write_roles>admin</write_roles>
+    </sys_properties>
+    <sys_translated_text action="DELETE" query="documentkey=3d94c495830f8b905465eec0deaad360"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</application>
+        <file_path/>
+        <instance_id>4b5931e1ebe0c718cbdefceacad0cded</instance_id>
+        <instance_name>dev394078</instance_name>
+        <name>sys_properties_3d94c495830f8b905465eec0deaad360</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties"><sys_properties action="INSERT_OR_UPDATE"><choices/><description>This property guides whether to enable log points feature or not</description><ignore_cache>true</ignore_cache><is_private>false</is_private><name>x_58872_needit.glide.debug.log_point</name><read_roles>admin</read_roles><suffix>glide.debug.log_point</suffix><sys_class_name>sys_properties</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-30 13:55:14</sys_created_on><sys_id>3d94c495830f8b905465eec0deaad360</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_58872_needit.glide.debug.log_point</sys_name><sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package><sys_policy/><sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope><sys_update_name>sys_properties_3d94c495830f8b905465eec0deaad360</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-30 13:55:14</sys_updated_on><type>boolean</type><value>true</value><write_roles>admin</write_roles></sys_properties><sys_translated_text action="delete_multiple" query="documentkey=3d94c495830f8b905465eec0deaad360"/></record_update>]]></payload>
+        <payload_hash>690490221</payload_hash>
+        <record_name>x_58872_needit.glide.debug.log_point</record_name>
+        <reverted_from/>
+        <source>b163186883cf07905465eec0deaad37f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-30 13:55:15</sys_created_on>
+        <sys_id>c51584d5830f8b905465eec0deaad3af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a052f3f7430000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-30 13:55:15</sys_updated_on>
+        <type>System Property</type>
+        <update_guid>851584d53b0f8b90352ddd5154d8f4ae</update_guid>
+        <update_guid_history>851584d53b0f8b90352ddd5154d8f4ae:690490221</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-30 14:36:08</sys_created_on>
+        <sys_db_object display_value="" name="sys_properties">sys_properties</sys_db_object>
+        <sys_id>06ca0b4694b249628944b591162d5d44</sys_id>
+        <sys_metadata>3d94c495830f8b905465eec0deaad360</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_58872_needit.glide.debug.log_point</sys_name>
+        <sys_package display_value="NeedIt" source="x_58872_needit">6ead8e780f603200cd674f8ce1050ed1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt">6ead8e780f603200cd674f8ce1050ed1</sys_scope>
+        <sys_scope_delete display_value="">94872a8897db403e8ee69a431de2fca4</sys_scope_delete>
+        <sys_update_name>sys_properties_3d94c495830f8b905465eec0deaad360</sys_update_name>
+        <sys_update_version display_value="sys_properties_3d94c495830f8b905465eec0deaad360">c51584d5830f8b905465eec0deaad3af</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-30 14:36:08</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
